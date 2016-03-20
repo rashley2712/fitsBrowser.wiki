@@ -3,5 +3,7 @@
 Overview: Run 'fitsBrowser' in a folder where you have a load of FITS files that might contain images. It will inspect each file in the folder and try to find image (bitmap) data. If it finds something, it will generate a PNG version of the image and a thumbnail and also create an 'index.html' file that can be opened with a browser so that you can quickly run through the images. 
 
 Installation:
+
 1. Download the repository using `git clone https://github.com/rashley2712/fitsBrowser`
+
 2. Make sure that `fitsBrowser.py` is in your `$PATH` 
