@@ -7,3 +7,5 @@ Installation:
 1. Download the repository using `git clone https://github.com/rashley2712/fitsBrowser`
 
 2. Make sure that `fitsBrowser.py` is in your `$PATH` 
+
+3. Add the install path to your `$PYTHON_PATH` environment variable
