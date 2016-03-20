@@ -14,7 +14,7 @@ Overview: Run 'fitsBrowser' in a folder where you have a load of FITS files that
 
 ## Requirements
 
-`fitsBrowser` is written and test in Python2.7. It has *not* been tested in Python3 yet. 
+`fitsBrowser` is written and tested in Python2.7. It has *not* been tested in Python3 yet. 
 
 `fitsBrowser` requires the following modules to be installed.
 
