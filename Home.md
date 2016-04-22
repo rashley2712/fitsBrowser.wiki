@@ -21,5 +21,6 @@ Overview: Run 'fitsBrowser' in a folder where you have a load of FITS files that
 `fitsBrowser` requires the following modules to be installed.
 
 * `Numpy`
+* `Scipy`
 * `Astropy`
 * `Pillow` PIL Imaging library.
