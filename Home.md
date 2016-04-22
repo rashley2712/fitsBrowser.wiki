@@ -12,7 +12,7 @@ Overview: Run 'fitsBrowser' in a folder where you have a load of FITS files that
 
 4. Run `fitsBrowser.py -h` for command-line options.
 
-5. fitsBrowser.py needs to know where the code has been place on your machine. This is that it can copy some of the HTML related files to the final output directory. This is specified in the command-line option `--installpath` or can be configured in the `~/.config/fitsBrowser/fitsBrowser.conf` file.
+5. fitsBrowser.py needs to know where the code has been placed on your machine. This is so that it can copy some of the HTML related files to the final output directory. This is specified in the command-line option `--installpath` or can be configured in the `~/.config/fitsBrowser/fitsBrowser.conf` file.
 
 ## Requirements
 
