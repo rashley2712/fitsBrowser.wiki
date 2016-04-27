@@ -5,6 +5,6 @@ In order to extract a set of FITS headers from each file.
 1. Create a text file with a list of the desired FITS headers. One per line. Lines starting with `#` are treated as comments. 
 2. Save this file somewhere.
 3. When running `fitsBrowser.py` specify this file using the `--headerlist` directive in the command-line options. 
-4. fitsBrowser will search in each FITS file for these headers and save it for display alongside the thumbnails in the 'row' view. 
+4. fitsBrowser will search in each FITS file for these headers and save them for display alongside the thumbnails in the 'row' view. 
 5. When using the search box at the top of the preview tool, these extracted fields will be used as searchable data.
 
