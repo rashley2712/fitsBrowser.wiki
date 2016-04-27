@@ -17,5 +17,6 @@ Typical steps to creating a browseable repository of FITS files is as follows:
 * Preview the images by pressing the 'p' key. 
 * Scroll through the images with the 'left' and 'right' arrow keys. 
 * Filter the list of images using the 'Search' tool which will filter by filename and any extracted FITS headers.
+* View the fully rendered PNG image by clicking on the image thumbnail, or by pressing 'Enter/Return' when previewing the image.
 
 
