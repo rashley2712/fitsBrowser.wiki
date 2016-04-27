@@ -11,4 +11,12 @@ Typical steps to creating a browseable repository of FITS files is as follows:
 1. Change to the directory containing the FITS files. eg. `cd /home/data/20160122`.
 2. Run fitsBrowser with output going to the www folder. eg. `fitsBrowser.py --webpath /home/myusername/www/20160122`.
 3. fitsBrowser completes with the message stating, `Point your browser at: file:///home/myusername/www/20160425/index.html`
+4. Open this location in your favourite web browser. eg Chrome, Firefox, Safari, even Microsoft Edge.
+
+* Browse the list of images. 
+* Use buttons to change the view from list view to tabular view.
+* Sort ascending, descending. 
+* Preview the images by pressing the 'p' key. 
+* Scroll through the images with the 'left' and 'right' arrow keys. 
+
 
