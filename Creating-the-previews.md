@@ -5,3 +5,10 @@ Once you have [installed](https://github.com/rashley2712/fitsBrowser/wiki/Instal
 For a complete list of command-line options type `fitsBrowser.py -h`. 
 
 By default `fitsBrowser.py` will create the preview files in the current folder. This is probably not desirable for most people, so you can specify the output path using the `--webpath` directory. 
+
+Typical steps to creating a browseable repository of FITS files is as follows: 
+
+1. Change to the directory containing the FITS files. eg. `cd /home/data/20160122`.
+2. Run fitsBrowser with output going to the www folder. eg. `fitsBrowser.py --webpath /home/myusername/www/20160122`.
+3. fitsBrowser completes with the message stating, `Point your browser at: file:///home/myusername/www/20160425/index.html`
+
